@@ -1,8 +1,8 @@
 # Kitchen Perfumery: An Inspired-by Libre Recipe
 
 [![make.fun](https://make.fun/badge/u-goldbars-kitchen-perfumery-an-inspired-by-libre-d56d791e.svg)](https://make.fun/c/u-goldbars-kitchen-perfumery-an-inspired-by-libre-d56d791e)
-[![make.fun bounty](https://img.shields.io/badge/make.fun-%242%20pool%20%2F%205%20paid-blue)](https://make.fun/c/u-goldbars-kitchen-perfumery-an-inspired-by-libre-d56d791e)
-[![make.fun deadline](https://img.shields.io/badge/make.fun-deadline%202026--12--20%2001%3A05%20UTC-orange)](https://make.fun/c/u-goldbars-kitchen-perfumery-an-inspired-by-libre-d56d791e)
+[![make.fun rank](https://make.fun/badge/u-goldbars-kitchen-perfumery-an-inspired-by-libre-d56d791e/rsronihasan5/u-goldbars-kitchen-perfumery-an-inspired-by-libre-d56d791e-entry/rank.svg)](https://make.fun/c/u-goldbars-kitchen-perfumery-an-inspired-by-libre-d56d791e)
+[![make.fun reward](https://make.fun/badge/u-goldbars-kitchen-perfumery-an-inspired-by-libre-d56d791e/rsronihasan5/u-goldbars-kitchen-perfumery-an-inspired-by-libre-d56d791e-entry/reward.svg)](https://make.fun/c/u-goldbars-kitchen-perfumery-an-inspired-by-libre-d56d791e)
 
 Entry repository: `rsronihasan5/u-goldbars-kitchen-perfumery-an-inspired-by-libre-d56d791e-entry`
 Bounty: https://make.fun/c/u-goldbars-kitchen-perfumery-an-inspired-by-libre-d56d791e
